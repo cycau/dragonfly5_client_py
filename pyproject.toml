@@ -26,6 +26,8 @@ dependencies = [
 dev = [
     "mypy",
     "ruff",
+    "types-PyYAML",
+    "types-nanoid",
 ]
 
 [project.urls]

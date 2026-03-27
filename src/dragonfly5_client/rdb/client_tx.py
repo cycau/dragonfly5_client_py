@@ -30,7 +30,6 @@ from .types import (
     Params,
     QueryOptions,
     Records,
-    TxInfo,
     HEADER_DB_NAME,
     HEADER_TX_ID,
 )
