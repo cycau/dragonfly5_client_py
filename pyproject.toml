@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cycau-dragonfly5-client"
+version = "1.0.0"
+description = "Dragonfly5 サーバーに HTTP 経由で接続し、RDB 操作（Query / Execute / Transaction）を行う Python クライアントライブラリ"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Framework :: AsyncIO",
+]
+keywords = ["dragonfly5", "rdb", "database", "client", "sql"]
+dependencies = [
+    "aiohttp>=3.9",
+    "pyyaml>=6.0",
+    "nanoid>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy",
+    "ruff",
+]
+
+[project.urls]
+Homepage = "https://github.com/cycau/dragonfly5_client_py"
+Repository = "https://github.com/cycau/dragonfly5_client_py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dragonfly5_client"]
